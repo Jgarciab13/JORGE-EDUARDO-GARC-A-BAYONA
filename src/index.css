@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Alex+Brush&family=Cinzel:wght@600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Montserrat:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Outfit', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-alex: 'Alex Brush', cursive;
+  --font-cinzel: 'Cinzel', serif;
+  --font-playfair: 'Playfair Display', serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+
+  /* Custom palette colors matching professional sky blue/celestial tones */
+  --color-brand-mint: #0EA5E9;    /* Celeste / Sky Blue primary */
+  --color-brand-mint-dark: #0284C7;
+  --color-brand-mint-light: #E0F2FE;
+  
+  --color-brand-blue: #0284C7;    /* Azul Oscuro Cielo */
+  --color-brand-blue-dark: #0369A1;
+  --color-brand-blue-light: #F0F9FF;
+  
+  --color-brand-amber: #F59E0B;   /* Oro / Ámbar state */
+  --color-brand-amber-dark: #D97706;
+  --color-brand-amber-light: #FEF3C7;
+  
+  --color-brand-bg: #F0F6FC;      /* Fondo Claro Celeste Suave */
+}
+
+/* Custom transitions and scrollbar stylings */
+html, body {
+  background-color: var(--color-brand-bg);
+  font-family: var(--font-sans);
+  color: #1E293B;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Hide scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

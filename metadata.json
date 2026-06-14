@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Congreso Peritos Forenses Piura 2026",
+  "description": "Plataforma integral de gestión, ingeniería educativa, avales legales, simulador de Google Workspace y planificador financiero para el I Congreso Internacional de Peritos Forenses - Piura 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
